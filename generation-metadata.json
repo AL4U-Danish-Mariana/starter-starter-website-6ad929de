@@ -1,0 +1,10 @@
+{
+  "generatedBy": "Hugging Face dynamic website generation",
+  "generatedAt": "2026-07-03T00:37:36.104Z",
+  "summary": "Hugging Face site generation needed a local static fallback after validation issues: site: Generated files still contain placeholders or template language. site-backup: Hugging Face request failed (400): {\"message\":\"invalid request error trace_id: 51a7f1398cf4",
+  "requiredFiles": [
+    "index.html",
+    "styles.css",
+    "script.js"
+  ]
+}

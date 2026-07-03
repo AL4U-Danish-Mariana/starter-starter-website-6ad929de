@@ -1,0 +1,363 @@
+{
+  "site_name": "Starter Website",
+  "site_type": "company",
+  "audience": "",
+  "business_goal": "Prioritize the business offer, who it serves, services or products, proof, differentiators, process, trust, and a clear call to action. Avoid resume-style language unless the company is founder-led.",
+  "brand_voice": "",
+  "source_facts": [
+    {
+      "fact": "A LITTLE TECH FOR YOU (ALT4U)",
+      "evidence_excerpt": "A LITTLE TECH FOR YOU (ALT4U)"
+    },
+    {
+      "fact": "MASTER SOURCE DOCUMENT FOR WEBSITE GENERATION",
+      "evidence_excerpt": "MASTER SOURCE DOCUMENT FOR WEBSITE GENERATION"
+    },
+    {
+      "fact": "Prepared from available project context and prior ALT4U discussion context.",
+      "evidence_excerpt": "Prepared from available project context and prior ALT4U discussion context."
+    },
+    {
+      "fact": "Last updated: 2026-07-02",
+      "evidence_excerpt": "Last updated: 2026-07-02"
+    },
+    {
+      "fact": "IMPORTANT USE NOTE",
+      "evidence_excerpt": "IMPORTANT USE NOTE"
+    },
+    {
+      "fact": "This document is written as source material for generating an A Little Tech For You website.",
+      "evidence_excerpt": "This document is written as source material for generating an A Little Tech For You website."
+    },
+    {
+      "fact": "It should be treated as the approved base information for the brand, business, current offerings, future direction, and tool/product roadmap.",
+      "evidence_excerpt": "It should be treated as the approved base information for the brand, business, current offerings, future direction, and tool/product roadmap."
+    },
+    {
+      "fact": "Do not invent facts beyond what is stated here.",
+      "evidence_excerpt": "Do not invent facts beyond what is stated here."
+    },
+    {
+      "fact": "If a detail is marked as future, beta, coming soon, optional, or not yet launched, the generated website must not present it as already live.",
+      "evidence_excerpt": "If a detail is marked as future, beta, coming soon, optional, or not yet launched, the generated website must not present it as already live."
+    },
+    {
+      "fact": "Do not include API keys, passwords, tokens, or credentials in any public website output.",
+      "evidence_excerpt": "Do not include API keys, passwords, tokens, or credentials in any public website output."
+    },
+    {
+      "fact": "============================================================",
+      "evidence_excerpt": "============================================================"
+    },
+    {
+      "fact": "CORE IDENTITY",
+      "evidence_excerpt": "CORE IDENTITY"
+    },
+    {
+      "fact": "============================================================",
+      "evidence_excerpt": "============================================================"
+    },
+    {
+      "fact": "Official business/project name:",
+      "evidence_excerpt": "Official business/project name:"
+    },
+    {
+      "fact": "A Little Tech For You",
+      "evidence_excerpt": "A Little Tech For You"
+    },
+    {
+      "fact": "Common short forms:",
+      "evidence_excerpt": "Common short forms:"
+    },
+    {
+      "fact": "ALittleTechForYou",
+      "evidence_excerpt": "ALittleTechForYou"
+    },
+    {
+      "fact": "A Little Tech For You",
+      "evidence_excerpt": "A Little Tech For You"
+    },
+    {
+      "fact": "Primary domain direction:",
+      "evidence_excerpt": "Primary domain direction:"
+    },
+    {
+      "fact": "alittletechforyou.com",
+      "evidence_excerpt": "alittletechforyou.com"
+    },
+    {
+      "fact": "Possible public contact/admin email direction:",
+      "evidence_excerpt": "Possible public contact/admin email direction:"
+    },
+    {
+      "fact": "hello@alittletechforyou.com",
+      "evidence_excerpt": "hello@alittletechforyou.com"
+    }
+  ],
+  "must_include_facts": [
+    "A LITTLE TECH FOR YOU (ALT4U)",
+    "MASTER SOURCE DOCUMENT FOR WEBSITE GENERATION",
+    "Prepared from available project context and prior ALT4U discussion context.",
+    "Last updated: 2026-07-02",
+    "IMPORTANT USE NOTE",
+    "This document is written as source material for generating an A Little Tech For You website.",
+    "It should be treated as the approved base information for the brand, business, current offerings, future direction, and tool/product roadmap.",
+    "Do not invent facts beyond what is stated here.",
+    "If a detail is marked as future, beta, coming soon, optional, or not yet launched, the generated website must not present it as already live.",
+    "Do not include API keys, passwords, tokens, or credentials in any public website output.",
+    "============================================================",
+    "CORE IDENTITY",
+    "============================================================",
+    "Official business/project name:",
+    "A Little Tech For You",
+    "Common short forms:",
+    "ALittleTechForYou",
+    "A Little Tech For You",
+    "Primary domain direction:",
+    "alittletechforyou.com",
+    "Possible public contact/admin email direction:",
+    "hello@alittletechforyou.com"
+  ],
+  "project_cards": [
+    {
+      "title": "MASTER SOURCE DOCUMENT FOR WEBSITE GENERATION",
+      "description": "MASTER SOURCE DOCUMENT FOR WEBSITE GENERATION",
+      "details": [
+        "MASTER SOURCE DOCUMENT FOR WEBSITE GENERATION"
+      ],
+      "evidence_excerpt": "MASTER SOURCE DOCUMENT FOR WEBSITE GENERATION"
+    },
+    {
+      "title": "Prepared from available project context and prior ALT4U discussion context",
+      "description": "Prepared from available project context and prior ALT4U discussion context.",
+      "details": [
+        "Prepared from available project context and prior ALT4U discussion context."
+      ],
+      "evidence_excerpt": "Prepared from available project context and prior ALT4U discussion context."
+    },
+    {
+      "title": "This document is written as source material for generating an A Little Tech For You websit",
+      "description": "This document is written as source material for generating an A Little Tech For You website.",
+      "details": [
+        "This document is written as source material for generating an A Little Tech For You website."
+      ],
+      "evidence_excerpt": "This document is written as source material for generating an A Little Tech For You website."
+    },
+    {
+      "title": "It should be treated as the approved base information for the brand, business, current off",
+      "description": "It should be treated as the approved base information for the brand, business, current offerings, future direction, and tool/product roadmap.",
+      "details": [
+        "It should be treated as the approved base information for the brand, business, current offerings, future direction, and tool/product roadmap."
+      ],
+      "evidence_excerpt": "It should be treated as the approved base information for the brand, business, current offerings, future direction, and tool/product roadmap."
+    },
+    {
+      "title": "If a detail is marked as future, beta, coming soon, optional, or not yet launched, the gen",
+      "description": "If a detail is marked as future, beta, coming soon, optional, or not yet launched, the generated website must not present it as already live.",
+      "details": [
+        "If a detail is marked as future, beta, coming soon, optional, or not yet launched, the generated website must not present it as already live."
+      ],
+      "evidence_excerpt": "If a detail is marked as future, beta, coming soon, optional, or not yet launched, the generated website must not present it as already live."
+    },
+    {
+      "title": "Do not include API keys, passwords, tokens, or credentials in any public website output",
+      "description": "Do not include API keys, passwords, tokens, or credentials in any public website output.",
+      "details": [
+        "Do not include API keys, passwords, tokens, or credentials in any public website output."
+      ],
+      "evidence_excerpt": "Do not include API keys, passwords, tokens, or credentials in any public website output."
+    },
+    {
+      "title": "Official business/project name",
+      "description": "Official business/project name:",
+      "details": [
+        "Official business/project name:"
+      ],
+      "evidence_excerpt": "Official business/project name:"
+    }
+  ],
+  "do_not_include": [
+    "Do not include email.",
+    "Do not include phone.",
+    "Do not include location.",
+    "Do not invent names, employers, headlines, taglines, summaries, skills, locations, services, education, experience, metrics, or contact details."
+  ],
+  "generation_instructions": {
+    "selected_purpose": {
+      "key": "company",
+      "label": "Company / small business website",
+      "guidance": "Prioritize the business offer, who it serves, services or products, proof, differentiators, process, trust, and a clear call to action. Avoid resume-style language unless the company is founder-led."
+    },
+    "visual_style": {
+      "key": "executive",
+      "guidance": "Use a polished executive profile feel: restrained luxury, authority, credibility, outcome-focused sections, and refined spacing."
+    },
+    "customer_design_direction": "",
+    "selected_colors": {
+      "color1": "#3B6AA7",
+      "color2": "#E1A05F"
+    },
+    "privacy": {
+      "exclusions": [
+        "email",
+        "phone",
+        "location"
+      ],
+      "notes": ""
+    },
+    "assets": {
+      "headshot": [
+        {
+          "field": "headshot",
+          "src": "assets/headshot.jpg",
+          "originalName": "mariana.jpg",
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "logo": [
+        {
+          "field": "logo",
+          "src": "assets/logo.png",
+          "originalName": "image.png",
+          "mimetype": "image/png"
+        }
+      ],
+      "gallery": [
+        {
+          "field": "gallery",
+          "src": "assets/gallery-1.jpg",
+          "originalName": "danish.jpg",
+          "mimetype": "image/jpeg"
+        }
+      ]
+    }
+  },
+  "colors": {
+    "color1": "#3B6AA7",
+    "color2": "#E1A05F"
+  },
+  "privacy": {
+    "exclusions": [
+      "email",
+      "phone",
+      "location"
+    ],
+    "notes": ""
+  },
+  "assets": {
+    "headshot": [
+      {
+        "field": "headshot",
+        "src": "assets/headshot.jpg",
+        "originalName": "mariana.jpg",
+        "mimetype": "image/jpeg"
+      }
+    ],
+    "logo": [
+      {
+        "field": "logo",
+        "src": "assets/logo.png",
+        "originalName": "image.png",
+        "mimetype": "image/png"
+      }
+    ],
+    "gallery": [
+      {
+        "field": "gallery",
+        "src": "assets/gallery-1.jpg",
+        "originalName": "danish.jpg",
+        "mimetype": "image/jpeg"
+      }
+    ]
+  },
+  "workflow": {
+    "purpose_key": "company",
+    "purpose_label": "Company / small business website",
+    "visual_style": "executive"
+  },
+  "visual_direction": "Use a polished executive profile feel: restrained luxury, authority, credibility, outcome-focused sections, and refined spacing.",
+  "color_strategy": "Use #3B6AA7 and #E1A05F as the main color direction.",
+  "pages_or_sections": [
+    {
+      "id": "hero",
+      "label": "Introduction",
+      "purpose": "Create a clear first impression from the approved source material.",
+      "content_notes": [
+        "A LITTLE TECH FOR YOU (ALT4U)",
+        "MASTER SOURCE DOCUMENT FOR WEBSITE GENERATION"
+      ]
+    },
+    {
+      "id": "overview",
+      "label": "Overview",
+      "purpose": "Explain the main offer, story, role, project, or purpose without adding unsupported details.",
+      "content_notes": [
+        "MASTER SOURCE DOCUMENT FOR WEBSITE GENERATION",
+        "Prepared from available project context and prior ALT4U discussion context.",
+        "Last updated: 2026-07-02"
+      ]
+    },
+    {
+      "id": "projects",
+      "label": "Projects",
+      "purpose": "Present every source-supported project as useful visitor-facing cards.",
+      "content_notes": [
+        "MASTER SOURCE DOCUMENT FOR WEBSITE GENERATION",
+        "Prepared from available project context and prior ALT4U discussion context.",
+        "This document is written as source material for generating an A Little Tech For You website.",
+        "It should be treated as the approved base information for the brand, business, current offerings, future direction, and tool/product roadmap.",
+        "If a detail is marked as future, beta, coming soon, optional, or not yet launched, the generated website must not present it as already live.",
+        "Do not include API keys, passwords, tokens, or credentials in any public website output.",
+        "Official business/project name:"
+      ]
+    },
+    {
+      "id": "details",
+      "label": "Source-Backed Details",
+      "purpose": "Turn the strongest provided facts into useful visitor-facing content.",
+      "content_notes": [
+        "Prepared from available project context and prior ALT4U discussion context.",
+        "Last updated: 2026-07-02",
+        "IMPORTANT USE NOTE",
+        "This document is written as source material for generating an A Little Tech For You website.",
+        "It should be treated as the approved base information for the brand, business, current offerings, future direction, and tool/product roadmap.",
+        "Do not invent facts beyond what is stated here.",
+        "If a detail is marked as future, beta, coming soon, optional, or not yet launched, the generated website must not present it as already live.",
+        "Do not include API keys, passwords, tokens, or credentials in any public website output."
+      ]
+    },
+    {
+      "id": "proof",
+      "label": "Proof Points",
+      "purpose": "Make the website feel substantial by organizing concrete source-backed evidence.",
+      "content_notes": [
+        "It should be treated as the approved base information for the brand, business, current offerings, future direction, and tool/product roadmap.",
+        "Do not invent facts beyond what is stated here.",
+        "If a detail is marked as future, beta, coming soon, optional, or not yet launched, the generated website must not present it as already live.",
+        "Do not include API keys, passwords, tokens, or credentials in any public website output.",
+        "============================================================",
+        "CORE IDENTITY",
+        "============================================================",
+        "Official business/project name:"
+      ]
+    },
+    {
+      "id": "contact",
+      "label": "Next Step",
+      "purpose": "Give the visitor a clear next step using only provided contact details when available.",
+      "content_notes": [
+        "hello@alittletechforyou.com"
+      ]
+    }
+  ],
+  "calls_to_action": [],
+  "seo": {
+    "title": "Starter Website",
+    "description": "A LITTLE TECH FOR YOU (ALT4U)"
+  },
+  "contact": {
+    "email": "hello@alittletechforyou.com",
+    "phone": "",
+    "location": ""
+  }
+}
